@@ -1,0 +1,7 @@
+Joao V. Waldrich <contact@waldrich.lu>
+
+The four sounds (Dawn, Bell, Marimba, Beep) are computed by the program itself, in src/sound.cpp. No recording is used, and they have the license of the program.
+They are played with the client library of PulseAudio (LGPL-2.1-or-later), which PipeWire answers too, used as a library.
+Glyphs from Material Symbols, by Google (Apache-2.0, see LICENSES/material-symbols.txt)
+
+What it does was compared with the documentation of KClock (KDE), GNOME Clocks and KAlarm (KDE). No code of theirs is here.

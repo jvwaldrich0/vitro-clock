@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Vitro Clock
+GenericName=Alarms and timers
+GenericName[es]=Alarmas y temporizadores
+GenericName[pt]=Alarmes e timers
+Comment=Alarms that ring with the window closed, timers, a stopwatch and the time in other cities
+Comment[es]=Alarmas que suenan con la ventana cerrada, temporizadores, cronómetro y la hora de otras ciudades
+Comment[pt]=Alarmes que tocam com a janela fechada, timers, cronômetro e a hora em outras cidades
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/vitro-clock
+Icon=@APP_ID@
+Terminal=false
+StartupNotify=true
+StartupWMClass=vitro-clock
+Categories=Qt;KDE;Utility;Clock;
+Keywords=alarm;timer;stopwatch;clock;world;pomodoro;vitro;alarme;relógio;cronômetro;despertador;alarma;reloj;temporizador;
