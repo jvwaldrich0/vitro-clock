@@ -85,7 +85,7 @@ Measured in a virtual screen without a graphics card:
 
 | | |
 |---|---|
-| The service, waiting for 6 alarms and 5 timers | 3 MB, 0% of the processor: it doesn't wake up once in 20 seconds |
+| The service, waiting for 6 alarms and 5 timers | 3 to 6 MB, 0% of the processor: it doesn't wake up once in 20 seconds |
 | How late an alarm rings | about 0.01 s |
 | Start of the window | 0.13 s |
 | The window | 41 MB; about 0.5% of one core while it shows the seconds, 0% when it is minimized |
