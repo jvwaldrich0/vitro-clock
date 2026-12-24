@@ -131,7 +131,7 @@ Early, and developed on one machine: Arch Linux, Plasma 6.7, Qt 6.12, systemd 26
 - A virtual machine did it for real: clock and zone changed, suspended, woken by an alarm.
 - The sound was recorded from a sound server without speakers.
 - Tested on X11 and on Wayland (KWin), in virtual screens.
-- Not tried: waking up a real computer, real speakers and headphones, a real graphics card, a screen reader.
+- Not tried: waking up a real computer, ringing behind a locked screen, real speakers and headphones, a real graphics card, a screen reader.
 
 The interface is in English, Portuguese and Spanish; the languages are in `i18n/`. To run the tests: `cmake --build build --target tst_clock vitro-clockd && ctest --test-dir build`. They need python-gobject, make no sound and show nothing.
 
